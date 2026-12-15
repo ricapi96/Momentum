@@ -1,11 +1,73 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Momentum is a personal fitness and wellness tracking application.">
     <title>Momentum</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-    
+
+    <header>
+        <h1>Momentum</h1>
+        <p>Make progress measurable.</p>
+    </header>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#workouts">Workouts</a>
+        <a href="#progress">Progress</a>
+        <a href="#history">History</a>
+    </nav>
+
+    <main>
+
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+            <p id="current-date"></p>
+
+            <div class="weekly-summary">
+                <h3>Weekly Progress</h3>
+                <p>Workouts completed: <span id="workout-count">0</span>/7</p>
+                <progress id="weekly-progress" value="0" max="7"></progress>
+            </div>
+        </section>
+
+        <section id="workouts">
+            <h2>Weekly Workouts</h2>
+
+            <div class="day-selector">
+                <button data-day="monday">Mon</button>
+                <button data-day="tuesday">Tue</button>
+                <button data-day="wednesday">Wed</button>
+                <button data-day="thursday">Thu</button>
+                <button data-day="friday">Fri</button>
+                <button data-day="saturday">Sat</button>
+                <button data-day="sunday">Sun</button>
+            </div>
+
+            <div id="workout-list"></div>
+        </section>
+
+        <section id="progress">
+            <h2>My Progress</h2>
+            <div id="progress-data"></div>
+        </section>
+
+        <section id="history">
+            <h2>Workout History</h2>
+            <div id="workout-history"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Momentum</p>
+    </footer>
+
 </body>
 </html>
